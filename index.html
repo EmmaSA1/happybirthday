@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Cumpleaños</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================ -->
+  <!-- PANTALLA DE LOGIN                                           -->
+  <!-- ============================================================ -->
+  <div id="loginScreen" class="screen login-screen">
+
+    <div class="bg-decoration">
+      <div class="bg-circle bg-circle--1"></div>
+      <div class="bg-circle bg-circle--2"></div>
+      <div class="bg-circle bg-circle--3"></div>
+    </div>
+
+    <div class="login-container">
+
+      <div class="login-left">
+        <div class="polaroid" id="polaroid">
+          <div class="polaroid-tape"></div>
+          <div class="polaroid-image">
+            <img
+              src="Dari.png"
+              alt="Foto de cumpleaños"
+              id="profilePhoto"
+            />
+          </div>
+          <div class="polaroid-caption">
+            <h1 class="birthday-name">Happy Birthday</h1>
+            <p class="birthday-sub">Hoy es tu día ✨</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="login-right">
+        <div class="login-card">
+          <div class="login-header">
+            <h2>Ingresa el código</h2>
+            <p>Digita los 6 dígitos para descubrir tu sorpresa</p>
+          </div>
+
+          <div class="code-display" id="codeDisplay">
+            <span class="code-dot" data-index="0"></span>
+            <span class="code-dot" data-index="7"></span>
+            <span class="code-dot" data-index="0"></span>
+            <span class="code-dot" data-index="7"></span>
+            <span class="code-dot" data-index="0"></span>
+            <span class="code-dot" data-index="4"></span>
+          </div>
+
+          <div class="error-message" id="errorMessage">
+            <span>✗</span> Código incorrecto, intenta de nuevo
+          </div>
+
+          <div class="keypad" id="keypad">
+            <button class="key" data-value="1">1</button>
+            <button class="key" data-value="2">2</button>
+            <button class="key" data-value="3">3</button>
+            <button class="key" data-value="4">4</button>
+            <button class="key" data-value="5">5</button>
+            <button class="key" data-value="6">6</button>
+            <button class="key" data-value="7">7</button>
+            <button class="key" data-value="8">8</button>
+            <button class="key" data-value="9">9</button>
+            <button class="key key--empty"></button>
+            <button class="key" data-value="0">0</button>
+            <button class="key key--back" id="backspace">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/>
+                <line x1="18" y1="9" x2="12" y2="15"/>
+                <line x1="12" y1="9" x2="18" y2="15"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- TRANSICIÓN CINEMATOGRÁFICA                                  -->
+  <!-- ============================================================ -->
+  <div class="cinematic-overlay" id="cinematicOverlay">
+    <div class="cinematic-curtain"></div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- PANTALLA DEL SOBRE / TARJETA                                -->
+  <!-- ============================================================ -->
+  <div id="envelopeScreen" class="screen envelope-screen">
+
+    <div class="envelope-bg-particles" id="envBgParticles"></div>
+
+    <div class="card-wrapper" id="cardWrapper">
+
+      <!-- Header de la tarjeta -->
+      <div class="card-header">
+        <div class="card-header-glow"></div>
+        <h1 class="card-happy">Happy Birthday!</h1>
+        <p class="card-person-name" id="cardPersonName">Dariana</p>
+      </div>
+
+      <!-- Sobre 3D -->
+      <div class="envelope-wrapper" id="envelopeWrapper">
+        <div class="envelope" id="envelope">
+
+          <!-- Parte trasera del sobre (visible cuando se abre) -->
+          <div class="env-back"></div>
+
+          <!-- Solapa del sobre (se abre) -->
+          <div class="env-flap" id="envFlap">
+            <div class="env-flap-inner"></div>
+            <!-- Sello dorado -->
+            <div class="env-seal" id="envSeal">
+              <div class="seal-ring"></div>
+              <div class="seal-inner">
+                <span class="seal-letter">♥</span>
+              </div>
+              <div class="seal-crack seal-crack--1"></div>
+              <div class="seal-crack seal-crack--2"></div>
+              <div class="seal-crack seal-crack--3"></div>
+            </div>
+          </div>
+
+          <!-- Cuerpo del sobre -->
+          <div class="env-body"></div>
+
+        </div>
+      </div>
+
+      <!-- Hint -->
+      <p class="envelope-hint" id="envelopeHint">Toca el sobre para abrirlo ✨</p>
+
+    </div>
+
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- ROMANTIC LANDING (aparece después de abrir el sobre)        -->
+  <!-- ============================================================ -->
+  <div id="romanticScreen" class="romantic-screen">
+    <div class="romantic-floating" id="romanticFloating"></div>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="heroSection">
+      <div class="hero-bg">
+        <div class="hero-stars" id="heroStars"></div>
+        <div class="hero-glow hero-glow--1"></div>
+        <div class="hero-glow hero-glow--2"></div>
+        <div class="hero-trees"></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-supra">07 · 07 · 04</p>
+        <h1 class="hero-title">
+          <span class="hero-title-line">Feliz Cumpleaños</span>
+          <span class="hero-title-line hero-title-line--sub">Dariana Belen Vences Estrada<span class="hero-emoji"></span></span>
+        </h1>
+        <p class="hero-message">
+          Hola Rabanito, en este mensaje quiero dejar en claro<br class="hide-mobile" />
+          que eres la persona más especial que tengo en mi vida<br class="hide-mobile" />
+          gracias por todas las risas, los momentos y el amor que compartimos.<br class="hide-mobile" />
+
+
+        </p>
+        <button class="hero-btn" id="heroBtn">READ YOUR LETTER</button>
+      </div>
+    </section>
+
+    <!-- LETTER SECTION -->
+    <section class="letter-section" id="letterSection">
+      <div class="letter-paper-bg">
+        <div class="letter-paper-inner">
+          <div class="letter-paper-deco letter-paper-deco--tl"></div>
+          <div class="letter-paper-deco letter-paper-deco--br"></div>
+          <h2 class="letter-paper-title">My Dearest <span id="letterName">Nombre</span> 💌</h2>
+          <div class="letter-paper-body" id="letterBody">
+            <p>Hoy no es un día cualquiera. Hoy es el día en que el universo decidió hacer un regalo especial al mundo: tú.</p>
+            <p>Cada momento a tu lado es un recuerdo que guardo en el corazón como un tesoro. Tu sonrisa ilumina mis días, tu voz es la melodía más hermosa y tu presencia hace que todo sea mejor.</p>
+            <p>En este día tan especial, quiero recordarte lo increíble que eres. No solo por fuera, sino por esa luz interior que contagia a todos los que tienen la suerte de conocerte.</p>
+            <p>Que este nuevo año de vida te traga todo lo que sueñas: aventuras, risas, amor, crecimiento y momentos inolvidables. Te mereces el mundo entero y más.</p>
+            <p>Gracias por existir, por brillar, por ser tú. Siempre.</p>
+          </div>
+          <p class="letter-paper-sign">Con todo mi amor,<br />siempre ❤️</p>
+          <div class="letter-paper-hearts">
+            <span>❤️</span><span>💕</span><span>❤️</span><span>💕</span><span>❤️</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery-section" id="gallerySection">
+      <h2 class="section-title">Nuestros Momentos <span>📸</span></h2>
+      <p class="section-sub">Cada imagen guarda un recuerdo especial</p>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="BB.jpeg" alt="Momento especial 1" loading="lazy" />
+          <div class="gallery-caption">Esa sonrisa que me enamora ❤️</div>
+        </div>
+        <div class="gallery-item">
+          <img src="mirada.jpeg" alt="Momento especial 2" loading="lazy" />
+          <div class="gallery-caption">Tu mirada lo dice todo ✨</div>
+        </div>
+        <div class="gallery-item">
+          <img src="comida.jpeg" alt="Momento especial 3" loading="lazy" />
+          <div class="gallery-caption">Nuestro lugar favorito 🌙</div>
+        </div>
+        <div class="gallery-item">
+          <img src="juntod.jpeg" alt="Momento especial 4" loading="lazy" />
+          <div class="gallery-caption">Siempre juntos 🤍</div>
+        </div>
+        <div class="gallery-item">
+          <img src="aventuras.jpeg" alt="Momento especial 5" loading="lazy" />
+          <div class="gallery-caption">Aventuras infinitas 🌟</div>
+        </div>
+        <div class="gallery-item">
+          <img src="juntoss.jpeg" alt="Momento especial 6" loading="lazy" />
+          <div class="gallery-caption">Tú y yo contra el mundo 💫</div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- COUNTDOWN SECTION -->
+    <section class="countdown-section" id="countdownSection">
+      <h2 class="section-title">Hasta tu próximo cumpleaños <span>⏳</span></h2>
+      <div class="countdown" id="countdown">
+        <div class="countdown-item">
+          <span class="countdown-num" id="countDays">00</span>
+          <span class="countdown-label">Días</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="countHours">00</span>
+          <span class="countdown-label">Horas</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="countMins">00</span>
+          <span class="countdown-label">Minutos</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="countSecs">00</span>
+          <span class="countdown-label">Segundos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="romantic-footer">
+      <p>Hecho con todo mi amor para ti ❤️</p>
+      <button class="footer-btn" id="btnReiniciar">◄ Volver a empezar</button>
+    </footer>
+  </div>
+
+  <!-- Canvas para confetti -->
+  <canvas id="confettiCanvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
