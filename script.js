@@ -2,7 +2,7 @@
    CONFIGURACIÓN
    ============================================================== */
 const CORRECT_CODE = '070704';
-const BIRTHDAY_NAME = 'Happy Birthday';
+const BIRTHDAY_NAME = 'Dariana';
 
 /* ==============================================================
    DOM REFERENCES
