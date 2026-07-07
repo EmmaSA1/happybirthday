@@ -71,12 +71,14 @@ body {
   position: fixed;
   inset: 0;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
+  align-items: safe center;
   justify-content: center;
   transition: opacity 0.8s ease, transform 0.8s ease;
   z-index: 1;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
 }
 
 .surprise-screen {
@@ -901,7 +903,8 @@ body {
   position: fixed;
   inset: 0;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
+  align-items: safe center;
   justify-content: center;
   transition: opacity 0.8s ease, transform 0.8s ease;
 }
@@ -916,6 +919,7 @@ body {
   pointer-events: none;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
 }
 
 .envelope-screen.active {
@@ -1435,6 +1439,8 @@ body {
   pointer-events: none;
   transition: opacity 1s ease;
   scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
 }
 
 .romantic-screen.active {

@@ -1,0 +1,115 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - img "Foto de cumpleaños" [ref=e12]
+      - generic [ref=e13]:
+        - heading "Dariana" [level=1] [ref=e14]
+        - paragraph [ref=e15]: Hoy es tu día ✨
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - heading "Ingresa el código" [level=2] [ref=e19]
+        - paragraph [ref=e20]: Digita los 6 dígitos para descubrir tu sorpresa
+      - generic [ref=e28]:
+        - generic [ref=e29]: ✗
+        - text: Código incorrecto, intenta de nuevo
+      - generic [ref=e30]:
+        - button "1" [ref=e31] [cursor=pointer]
+        - button "2" [ref=e32] [cursor=pointer]
+        - button "3" [ref=e33] [cursor=pointer]
+        - button "4" [ref=e34] [cursor=pointer]
+        - button "5" [ref=e35] [cursor=pointer]
+        - button "6" [ref=e36] [cursor=pointer]
+        - button "7" [ref=e37] [cursor=pointer]
+        - button "8" [ref=e38] [cursor=pointer]
+        - button "9" [ref=e39] [cursor=pointer]
+        - button
+        - button "0" [ref=e40] [cursor=pointer]
+        - button [ref=e41] [cursor=pointer]:
+          - img [ref=e42]
+  - generic:
+    - generic:
+      - generic:
+        - heading "Happy Birthday!" [level=1]
+        - paragraph: Dariana
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic: ♥
+      - paragraph: Toca el sobre para abrirlo ✨
+  - generic:
+    - generic:
+      - generic:
+        - paragraph: 07 · 07 · 04
+        - heading "Feliz Cumpleaños Dariana Belen Vences Estrada" [level=1]:
+          - generic: Feliz Cumpleaños
+          - generic: Dariana Belen Vences Estrada
+        - paragraph:
+          - text: Hola Rabanito, en este mensaje quiero dejar en claro
+          - text: que eres la persona más especial que tengo en mi vida
+          - text: gracias por todas las risas, los momentos y el amor que compartimos
+          - text: espero te guste este pequeño detalle...
+        - button "continua con..."
+    - generic:
+      - generic:
+        - generic:
+          - heading "Mi querida Dariana 💌" [level=2]
+          - generic:
+            - paragraph: Feliz cumpleaños, mi niña hermosa. ❤️
+            - paragraph: Hoy quiero agradecerle a la vida por haberte puesto en mi camino. Gracias por cada momento que hemos compartido, por cada risa que hizo mis días más felices, por cada abrazo que me hizo sentir en casa, por cada beso que guardo como uno de mis recuerdos más bonitos, por cada sonrisa que iluminó mis días y hasta por cada lágrima que me permitió conocerte aún más y estar contigo.
+            - paragraph: Eres una persona increíble, alguien que ha marcado mi vida de una forma que quizás nunca imagines. Gracias por ser tú, por enseñarme tanto y por regalarme tantos momentos que siempre llevaré en mi corazón.
+            - paragraph: Quiero que nunca olvides lo especial que eres. Mereces que todos tus sueños se hagan realidad, que nunca te falten motivos para sonreír y que la vida siempre te devuelva todo el amor que das.
+            - paragraph: Y aunque el tiempo pase, quiero que sepas que eres, has sido y siempre serás la niña con la que siempre soñaré. La persona que ocupa un lugar único en mi corazón y a quien jamás dejaré de desearle lo mejor.
+            - paragraph: Espero que este nuevo año de vida te regale muchísima felicidad, salud, paz y momentos inolvidables. Disfruta cada instante, porque hoy el yo celebro a alguien verdaderamente especial.
+            - paragraph: Quiero que sepas que siempre estaré aquí para ti, apoyándote en cada paso de tu camino y celebrando cada uno de tus logros, nunca estaras sola en esta vida.
+            - paragraph: Se que en estos momentos, tu vida es gris, pero no te preocupes, porque siempre habrá un arcoiris después de la tormenta, y yo estaré ahí para recordarte que eres fuerte y capaz de superar cualquier obstáculo. Por eso siempre estare orgulloso de ti, porque eres una persona valiente y resiliente, y sé que saldrás adelante con una sonrisa en el rostro. Cualquier cosa que necesites, siempre puedes contar conmigo. Estoy aquí para ti, para apoyarte y animarte en todo momento.
+            - paragraph: Y por ultimo, solo quiero agreadecerte por cada momento, porque me soportas y sobre todo porque siempre estás... Siempre seras la niña de mis ojos, gracias por dejar una huella en mi corazón, espero ser suficiente en estos momentos
+            - paragraph: Feliz cumpleaños, mi niña. Te quiero muchísimo. ❤️
+          - paragraph:
+            - text: Con todo mi amor,
+            - text: siempre ❤️
+          - generic: ❤️💕❤️💕❤️
+    - generic:
+      - heading "Nuestros Momentos 📸" [level=2]
+      - paragraph: Cada imagen guarda un recuerdo especial
+      - generic:
+        - generic:
+          - img "Momento especial 1"
+          - generic: Esa sonrisa que me enamora ❤️
+        - generic:
+          - img "Momento especial 2"
+          - generic: Tu mirada lo dice todo ✨
+        - generic:
+          - img "Momento especial 3"
+          - generic: Nuestro lugar favorito 🌙
+        - generic:
+          - img "Momento especial 4"
+          - generic: Siempre juntos 🤍
+        - generic:
+          - img "Momento especial 5"
+          - generic: Aventuras infinitas 🌟
+        - generic:
+          - img "Momento especial 6"
+          - generic: Tú y yo contra el mundo 💫
+    - generic:
+      - heading "Hasta tu próximo cumpleaños ⏳" [level=2]
+      - generic:
+        - generic:
+          - generic: "00"
+          - generic: Días
+        - generic: ":"
+        - generic:
+          - generic: "00"
+          - generic: Horas
+        - generic: ":"
+        - generic:
+          - generic: "00"
+          - generic: Minutos
+        - generic: ":"
+        - generic:
+          - generic: "00"
+          - generic: Segundos
+    - contentinfo:
+      - paragraph: Hecho con todo mi amor para ti ❤️
+      - button "◄ Volver a empezar"
